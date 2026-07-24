@@ -31,9 +31,9 @@ Two deliberate deviations from the emailed sample, both flagged for Akaku:
      the sample; the 2024 on-air writer did not emit them).
   2. The federal / national roll-up block (US House/Senate totals, national
      President) is NOT written here - that is a separate manual-entry stage.
-  3. RESOLVED (Kristy, option a): the Wailuku council title originally carried
-     internal commas ("County Council - Wailuku, Waihee, Waikapu"). Kristy chose
-     to drop them, so the title is now comma-free in maui_contest_ids.csv and no
+  3. RESOLVED (broadcaster, option a): the Wailuku council title originally carried
+     internal commas ("County Council - Wailuku, Waihee, Waikapu"). The broadcaster
+     chose to drop them, so the title is now comma-free in maui_contest_ids.csv and no
      2026 contest title contains a comma. csv.writer therefore never has to quote
      a display value on air. If a future title reintroduces a comma, revisit
      whether the Tricaster accepts RFC-4180-quoted values before trusting it.

@@ -72,7 +72,7 @@ def test_dryrun_real_2026_first_run_is_new(primary_2026_raw: Path, tmp_path: Pat
 
 @pytest.mark.m5
 def test_datalink_file_has_expected_keys(primary_2026_raw: Path, tmp_path: Path) -> None:
-    """The built DataLink file carries Kristy's contest/candidate keys."""
+    """The built DataLink file carries the broadcaster's contest/candidate keys."""
     result = run_once(
         _cfg(), summary_file=primary_2026_raw, state_dir=tmp_path, datalink_dir=tmp_path
     )

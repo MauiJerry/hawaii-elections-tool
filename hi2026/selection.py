@@ -8,15 +8,15 @@ date: 2026-07-16
 
 Akaku's broadcast covers only the Maui + statewide races, not the full 135-contest
 State feed. This module loads data/maui_contest_ids.csv - the 31 Contest IDs
-Kristy's Tricaster DataLink covers - and filters the parsed summary rows to just
-those contests.
+the broadcaster's Tricaster DataLink covers - and filters the parsed summary rows
+to just those contests.
 
 Selection is by **Contest ID**, never by Title: the State feed lists the Maui
 and Kauai mayoral races under the identical title "Mayor" with no county column,
 so only the numeric Contest ID (Maui = 568, Kauai = 374) separates them.
 
-The file also carries each contest's DataLink Key + Value (Kristy's authoritative
-Tricaster %key% / on-air display), so it doubles as the contest half of the
+The file also carries each contest's DataLink Key + Value (the broadcaster's
+authoritative Tricaster %key% / on-air display), so it doubles as the contest half of the
 key mapping. The per-candidate key mapping (CandidateKey) remains separate.
 """
 

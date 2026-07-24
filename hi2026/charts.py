@@ -16,7 +16,7 @@ to key over video:
 
 A candidate keeps the SAME color in both charts. Labels are bold white with a
 black outline so they read over any background. ``composite_on_background`` lays
-a transparent chart over a still (Kristy's star/island art) for previews or a
+a transparent chart over a still (the broadcaster's star/island art) for previews or a
 baked-in look.
 
 Inputs are the Contest/Candidate models from mapping.build_models - so the same

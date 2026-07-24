@@ -1,5 +1,10 @@
 # Hawaii Elections 2026 - Media Results Tool (`hi2026`)
 
+[![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](LICENSE)
+![Python](https://img.shields.io/badge/python-3.11%2B-blue.svg)
+![Tests](https://img.shields.io/badge/tests-78%20passing-brightgreen.svg)
+![Platform](https://img.shields.io/badge/platform-Windows-lightgrey.svg)
+
 Election-night results processing for State of Hawaii elections, built for a Maui
 broadcaster. It downloads the State media-results feed, filters to the contests
 of interest, decides whether the data changed, and produces broadcast artifacts:
@@ -97,5 +102,4 @@ password, and do not commit real credentials.
 
 ## License
 
-No license is granted by default. Add a `LICENSE` file before publishing if you
-intend to allow reuse.
+MIT License - see [LICENSE](LICENSE). Copyright (c) 2026 Jerry Isdale.

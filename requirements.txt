@@ -1,0 +1,15 @@
+# HI Elections 2026 tool - pinned runtime + test dependencies.
+requests>=2.31,<3
+python-dotenv>=1.0,<2
+chardet>=5.2,<6
+odfpy>=1.4,<2
+pytest>=8.0,<10
+
+# PDF fallback ingest (ingest_pdf) + broadcast chart rendering (charts).
+pymupdf>=1.24,<2
+matplotlib>=3.7,<4
+pillow>=10.0
+
+# Windows-only (printing + shared-folder shortcut). Installed on the production
+# laptop; not required to run the parser/detector tests cross-platform.
+pywin32>=306 ; sys_platform == "win32"

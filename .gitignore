@@ -1,0 +1,21 @@
+# Python
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.venv/
+venv/
+*.egg-info/
+
+# Credentials - NEVER commit
+secrets.local.env
+*.env.local
+
+# Runtime outputs (regenerated each run)
+state/
+download/
+output/
+datalink/
+
+# OS
+.DS_Store
+Thumbs.db

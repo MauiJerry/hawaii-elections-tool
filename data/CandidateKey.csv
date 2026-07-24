@@ -1,0 +1,90 @@
+#Contest ID,Candidate ID,Candidate Name,DataLinkID,DataLinkValue,Contest Party
+338,1,"BERNING, Nathan M.",USHouse01-NONP-candidate-01,Nathan M. BERNING,N
+336,2,"CODELIA, Edward A.",USHouse02-NONP-candidate-01,Edward A. CODELIA,N
+336,1,"TERRY, Randall",USHouse02-NONP-candidate-02,Randall TERRY,N
+266,1,"BOOKER, Jennifer",USHouse01-DEM-candidate-01,Jennifer BOOKER,D
+266,2,"CASE, Ed",USHouse01-DEM-candidate-02,Ed CASE,D
+266,4,"FATULA, Ben",USHouse01-DEM-candidate-03,Ben FATULA,D
+266,3,"KEOHOKALOLE, Jarrett K.",USHouse01-DEM-candidate-04,Jarrett K. KEOHOKALOLE,D
+266,5,"KISWANTO, Nicholas (Nick)",USHouse01-DEM-candidate-05,Nicholas (Nick) KISWANTO,D
+70,3,"BASIN, Kirill",USHouse02-DEM-candidate-01,Kirill BASIN,D
+70,5,"GUITHUES, Greg",USHouse02-DEM-candidate-02,Greg GUITHUES,D
+70,2,"KING, Steven",USHouse02-DEM-candidate-03,Steven KING,D
+70,4,"TOKUDA, Jill N.",USHouse02-DEM-candidate-04,Jill N. TOKUDA,D
+364,1,"CONLEY, Jordan S.",USHouse01-GREEN-candidate-01,Jordan S. CONLEY,G
+104,2,"LAM, Adriel C.",USHouse01-REPUB-candidate-01,Adriel C. LAM,R
+269,1,"AWA, Brenton",USHouse02-REPUB-candidate-01,Brenton AWA,R
+377,3,"BOURGOIN, Duke",Governor-DEM-candidate-01,Duke BOURGOIN,D
+377,1,"GREEN, Josh",Governor-DEM-candidate-02,Josh GREEN,D
+377,4,"LUCAS-TADEO, George (Teva)",Governor-DEM-candidate-03,George (Teva) LUCAS-TADEO,D
+377,2,"SHIM, Lauren Kapoliahi'iaka",Governor-DEM-candidate-04,Lauren Kapoliahi'iaka SHIM,D
+490,2,"CORDERY, Gary",Governor-REPUB-candidate-01,Gary CORDERY,R
+490,3,"FUJIYAMA, Ken",Governor-REPUB-candidate-02,Ken FUJIYAMA,R
+543,2,"GIUFFRE, John M. (Raghu)",Governor-NONP-candidate-01,John M. (Raghu) GIUFFRE,N
+543,4,"HILL, Bu Laia",Governor-NONP-candidate-02,Bu Laia HILL,N
+543,3,"LEWMAN, Clyde McClain (Mac)",Governor-NONP-candidate-03,Clyde McClain (Mac) LEWMAN,N
+543,1,"WILLIAMSON, Calvert A.",Governor-NONP-candidate-04,Calvert A. WILLIAMSON,N
+581,4,"ANTHONY, Daniel",LTGovernor-REPUB-candidate-01,Daniel ANTHONY,R
+581,1,"CRESENCIA, Hopelin (Hope)",LTGovernor-REPUB-candidate-02,Hopelin (Hope) CRESENCIA,R
+581,3,"MEJIA, Margaret Rose",LTGovernor-REPUB-candidate-03,Margaret Rose MEJIA,R
+581,2,"PETERS, Robert E.",LTGovernor-REPUB-candidate-04,Robert E. PETERS,R
+415,6,"BELATTI, Della Au",LTGovernor-DEM-candidate-01,Della Au BELATTI,D
+415,4,"CHOI, John",LTGovernor-DEM-candidate-02,John CHOI,D
+415,3,"CUADRA, Ku L. (Bobby)",LTGovernor-DEM-candidate-03,Ku L. (Bobby) CUADRA,D
+415,2,"KAWAKAMI, Derek S.K.",LTGovernor-DEM-candidate-04,Derek S.K. KAWAKAMI,D
+415,5,"PULETASI, Sam",LTGovernor-DEM-candidate-05,Sam PULETASI,D
+591,1,"KAMAU, Kilakila",LTGovernor-NONP-candidate-01,Kilakila KAMAU,N
+175,1,"HASHIMOTO, Troy N.",StateSenate05-DEM-candidate-01,Troy N. HASHIMOTO,D
+27,1,"WOODSON, Justin H.",StateHouse09-DEM-candidate-01,Justin H. WOODSON,D
+507,2,"BUMANGLAG, Travis",StateHouse10-REPUB-candidate-01,Travis BUMANGLAG,R
+156,1,"KAHO'OHANOHANO, Ki'i",StateHouse10-DEM-candidate-01,Ki'i KAHO'OHANOHANO,D
+156,2,"MIYAKE, Tyson K.",StateHouse10-DEM-candidate-02,Tyson K. MIYAKE,D
+271,1,"AMATO, Terez (T.Amato)",StateHouse11-DEM-candidate-01,Terez (T.Amato) AMATO,D
+396,2,"WALKER, Sheila",StateHouse11-REPUB-candidate-01,Sheila WALKER,R
+285,1,"JOHNSON, Dan",StateHouse12-REPUB-candidate-01,Dan JOHNSON,R
+188,2,"KUOHA, Keoni",StateHouse12-DEM-candidate-01,Keoni KUOHA,D
+188,1,"YAMASHITA, Kyle T.",StateHouse12-DEM-candidate-02,Kyle T. YAMASHITA,D
+151,1,"POEPOE, Mahina",StateHouse13-DEM-candidate-01,Mahina POEPOE,D
+330,1,"VANDERPOOL, Robin D.",StateHouse13-REPUB-candidate-01,Robin D. VANDERPOOL,R
+32,2,"BALINBIN, Kanamu",StateHouse14-DEM-candidate-01,Kanamu BALINBIN,D
+32,1,"OLSON, Ashley",StateHouse14-DEM-candidate-02,Ashley OLSON,D
+32,3,"PATEL, Sne",StateHouse14-DEM-candidate-03,Sne PATEL,D
+290,1,"COCHRAN, Elle",StateHouse14-REPUB-candidate-01,Elle COCHRAN,R
+493,1,"KIAKONA, Pa'ele",StateHouse14-GREEN-candidate-01,Pa'ele KIAKONA,G
+115,7,"AKINA, Adrian (Kealii)",OHA-ATLARGE-candidate-01,Adrian (Kealii) AKINA,NON
+115,6,"ANDERSON, Ikaika",OHA-ATLARGE-candidate-02,Ikaika ANDERSON,NON
+115,4,"BAKER, Karl Veto",OHA-ATLARGE-candidate-03,Karl Veto BAKER,NON
+115,14,"BILLIONAIRE, Shelby Pikachu",OHA-ATLARGE-candidate-04,Shelby Pikachu BILLIONAIRE,NON
+115,12,"BURKE, Jackie Kahookele",OHA-ATLARGE-candidate-05,Jackie Kahookele BURKE,NON
+115,16,"COSTELLO, Michelle (Mikala)",OHA-ATLARGE-candidate-06,Michelle (Mikala) COSTELLO,NON
+115,2,"CRABBE, Kanekoa (Koa)",OHA-ATLARGE-candidate-07,Kanekoa (Koa) CRABBE,NON
+115,9,"GALUTERIA, Brickwood M.",OHA-ATLARGE-candidate-08,Brickwood M. GALUTERIA,NON
+115,5,"KAUAULA, Clifford K.",OHA-ATLARGE-candidate-09,Clifford K. KAUAULA,NON
+115,13,"LEE, Brendon Kalei'aina",OHA-ATLARGE-candidate-10,Brendon Kalei'aina LEE,NON
+115,11,"MARTIN, Philip (Kawika)",OHA-ATLARGE-candidate-11,Philip (Kawika) MARTIN,NON
+115,1,"NIHIPALI, R. Kunani, Sr.",OHA-ATLARGE-candidate-12,R. Kunani NIHIPALI Sr.,NON
+115,10,"PARISH, Kalena A.",OHA-ATLARGE-candidate-13,Kalena A. PARISH,NON
+115,8,"SOUZA, Keoni",OHA-ATLARGE-candidate-14,Keoni SOUZA,NON
+115,15,"WAIHEE, John, IV",OHA-ATLARGE-candidate-15,John WAIHEE IV,NON
+568,2,"BISSEN, Richard T., Jr.",Mayor-MAUI-candidate-01,Richard T. BISSEN Jr.,NON
+568,9,"DUNBAR, John",Mayor-MAUI-candidate-02,John DUNBAR,NON
+568,1,"HERRMANN, Justin",Mayor-MAUI-candidate-03,Justin HERRMANN,NON
+568,5,"LA COSTA, P. Denise",Mayor-MAUI-candidate-04,P. Denise LA COSTA,NON
+568,3,"LIGGETT, Travis A.",Mayor-MAUI-candidate-05,Travis A. LIGGETT,NON
+568,10,"MOSES, Joseph",Mayor-MAUI-candidate-06,Joseph MOSES,NON
+568,6,"PETTERSON, Amy",Mayor-MAUI-candidate-07,Amy PETTERSON,NON
+568,7,"SUGIMURA, Yuki Lei Kashiwa",Mayor-MAUI-candidate-08,Yuki Lei Kashiwa SUGIMURA,NON
+568,4,"WELSH, Callahan P.",Mayor-MAUI-candidate-09,Callahan P. WELSH,NON
+568,8,"ZAHND, Laurent",Mayor-MAUI-candidate-10,Laurent ZAHND,NON
+488,1,"FORREST, James (Nahele)",Council-WAILUKUWAIHEEWAIKAPU-candidate-01,James (Nahele) FORREST,NON
+488,4,"KONOHIA, Randy Ha'aheo",Council-WAILUKUWAIHEEWAIKAPU-candidate-02,Randy Ha'aheo KONOHIA,NON
+488,3,"LINDSEY, Ashley Awakea",Council-WAILUKUWAIHEEWAIKAPU-candidate-03,Ashley Awakea LINDSEY,NON
+488,2,"LLOYD, Alan Peter",Council-WAILUKUWAIHEEWAIKAPU-candidate-04,Alan Peter LLOYD,NON
+488,5,"MONIZ, Marvin",Council-WAILUKUWAIHEEWAIKAPU-candidate-05,Marvin MONIZ,NON
+354,1,"ABABAN, Jason",Council-KAHULUI-candidate-01,Jason ABABAN,NON
+354,3,"BATANGAN, Kauanoe",Council-KAHULUI-candidate-02,Kauanoe BATANGAN,NON
+354,2,"KAMEKONA, Carol Lee",Council-KAHULUI-candidate-03,Carol Lee KAMEKONA,NON
+132,5,"CABILES, Derrick W.",Council-UPCOUNTRY-candidate-01,Derrick W. CABILES,NON
+132,3,"GUARD, John B., IV (Jb)",Council-UPCOUNTRY-candidate-02,John B. Guard IV (Jb),NON
+132,2,"PAHIA, Bobby",Council-UPCOUNTRY-candidate-03,Bobby PAHIA,NON
+132,4,"YOKOUCHI, Jon Masaru",Council-UPCOUNTRY-candidate-04,Jon Masaru YOKOUCHI,NON

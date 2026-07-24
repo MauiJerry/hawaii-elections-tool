@@ -1,0 +1,158 @@
+USHouse01-NONP,US House District 1 (N)
+USHouse01-NONP-blankover-COUNT,2426,USHouse01-NONP-blankover-PCT,86.6%
+USHouse01-NONP-candidate-01,Nathan M. BERNING,USHouse01-NONP-candidate-01-VOTE,377,USHouse01-NONP-candidate-01-PCT,13.4%
+USHouse02-NONP,US House District 2 (N)
+USHouse02-NONP-blankover-COUNT,2748,USHouse02-NONP-blankover-PCT,83.8%
+USHouse02-NONP-candidate-01,Edward A. CODELIA,USHouse02-NONP-candidate-01-VOTE,533,USHouse02-NONP-candidate-01-PCT,16.2%
+USHouse02-NONP-candidate-02,Randall TERRY,USHouse02-NONP-candidate-02-VOTE,1230,USHouse02-NONP-candidate-02-PCT,68.9%
+USHouse01-DEM,US House District 1 (D)
+USHouse01-DEM-blankover-COUNT,9868,USHouse01-DEM-blankover-PCT,10.4%
+USHouse01-DEM-candidate-01,Jennifer BOOKER,USHouse01-DEM-candidate-01-VOTE,78379,USHouse01-DEM-candidate-01-PCT,82.5%
+USHouse01-DEM-candidate-02,Ed CASE,USHouse01-DEM-candidate-02-VOTE,6731,USHouse01-DEM-candidate-02-PCT,7.1%
+USHouse01-DEM-candidate-03,Ben FATULA,USHouse01-DEM-candidate-03-VOTE,101,USHouse01-DEM-candidate-03-PCT,2.1%
+USHouse01-DEM-candidate-04,Jarrett K. KEOHOKALOLE,USHouse01-DEM-candidate-04-VOTE,6000,USHouse01-DEM-candidate-04-PCT,6.5%
+USHouse01-DEM-candidate-05,Nicholas (Nick) KISWANTO,USHouse01-DEM-candidate-05-VOTE,3681,USHouse01-DEM-candidate-05-PCT,3.2%
+USHouse02-DEM,US House District 2 (D)
+USHouse02-DEM-blankover-COUNT,18527,USHouse02-DEM-blankover-PCT,19.4%
+USHouse02-DEM-candidate-01,Kirill BASIN,USHouse02-DEM-candidate-01-VOTE,77015,USHouse02-DEM-candidate-01-PCT,80.6%
+USHouse02-DEM-candidate-02,Greg GUITHUES,USHouse02-DEM-candidate-02-VOTE,28391,USHouse02-DEM-candidate-02-PCT,40.3%
+USHouse02-DEM-candidate-03,Steven KING,USHouse02-DEM-candidate-03-VOTE,4910,USHouse02-DEM-candidate-03-PCT,2.7%
+USHouse02-DEM-candidate-04,Jill N. TOKUDA,USHouse02-DEM-candidate-04-VOTE,81046,USHouse02-DEM-candidate-04-PCT,82.9%
+USHouse01-GREEN,US House District 1 (G)
+USHouse01-GREEN-blankover-COUNT,1829,USHouse01-GREEN-blankover-PCT,56.2%
+USHouse01-GREEN-candidate-01,Jordan S. CONLEY,USHouse01-GREEN-candidate-01-VOTE,987,USHouse01-GREEN-candidate-01-PCT,72.6% 
+USHouse01-REPUB,US House District 1 (R)
+USHouse01-REPUB-blankover-COUNT,10869,USHouse01-REPUB-blankover-PCT,41.3%
+USHouse01-REPUB-candidate-01,Adriel C. LAM,USHouse01-REPUB-candidate-01-VOTE,15479,USHouse01-REPUB-candidate-01-PCT,58.7%
+USHouse02-REPUB,US House District 2 (R)
+USHouse02-REPUB-blankover-COUNT,11202,USHouse02-REPUB-blankover-PCT,40.1%
+USHouse02-REPUB-candidate-01,Brenton AWA,USHouse02-REPUB-candidate-01-VOTE,16745,USHouse02-REPUB-candidate-01-PCT,59.9%
+
+Governor-DEM, Governor (D)
+Governor-DEM-blankover-COUNT,4892,Governor-DEM-blankover-PCT,3.5%
+Governor-DEM-candidate-01,Duke BOURGOIN,Governor-DEM-candidate-01-VOTE,35891,Governor-DEM-candidate-01-PCT,59.4%
+Governor-DEM-candidate-02,Josh GREEN,Governor-DEM-candidate-02-VOTE,67281,Governor-DEM-candidate-02-PCT,80.6%
+Governor-DEM-candidate-03,George (Teva) LUCAS-TADEO,Governor-DEM-candidate-03-VOTE,65231,Governor-DEM-candidate-03-PCT,79.4%
+Governor-DEM-candidate-04,Lauren Kapoliahi'iaka SHIM,Governor-DEM-candidate-04-VOTE,40678,Governor-DEM-candidate-04-PCT,62.4%
+Governor-REPUB, Governor (R)
+Governor-REPUB-blankover-COUNT,3928,Governor-REPUB-blankover-PCT,3.1%
+Governor-REPUB-candidate-01,Gary CORDERY,Governor-REPUB-candidate-01-VOTE,268491,Governor-REPUB-candidate-01-PCT,46.9%
+Governor-REPUB-candidate-02,Ken FUJIYAMA,Governor-REPUB-candidate-02-VOTE,406921,Governor-REPUB-candidate-02-PCT,62.7%
+Governor-NONP, Governor (N)
+Governor-NONP-blankover-COUNT,789,Governor-NONP-blankover-PCT,2.7%
+Governor-NONP-candidate-01,John M. (Raghu) GIUFFRE,Governor-NONP-candidate-01-VOTE,24213,Governor-NONP-candidate-01-PCT,24.2%
+Governor-NONP-candidate-02,Bu Laia HILL,Governor-NONP-candidate-02-VOTE,53272,Governor-NONP-candidate-02-PCT,53.2%
+Governor-NONP-candidate-03,Clyde McClain (Mac) LEWMAN,Governor-NONP-candidate-03-VOTE,38281,Governor-NONP-candidate-03-PCT,38.2%
+Governor-NONP-candidate-04,Calvert A. WILLIAMSON,Governor-NONP-candidate-04-VOTE,73289,Governor-NONP-candidate-04-PCT,73.2%
+
+LTGovernor-REPUB, Lieutenant Governor (R)
+LTGovernor-REPUB-blankover-COUNT,1357,LTGovernor-REPUB-blankover-PCT,1.3%
+LTGovernor-REPUB-candidate-01,Daniel ANTHONY,LTGovernor-REPUB-candidate-01-VOTE,82901,LTGovernor-REPUB-candidate-01-PCT,82.9%
+LTGovernor-REPUB-candidate-02,Hopelin (Hope) CRESENCIA,LTGovernor-REPUB-candidate-02-VOTE,49201,LTGovernor-REPUB-candidate-02-PCT,49.2%
+LTGovernor-REPUB-candidate-03,Margaret Rose MEJIA,LTGovernor-REPUB-candidate-03-VOTE,10492,LTGovernor-REPUB-candidate-03-PCT,10.4%
+LTGovernor-REPUB-candidate-04,Robert E. PETERS,LTGovernor-REPUB-candidate-04-VOTE,84721,LTGovernor-REPUB-candidate-04-PCT,84.7%
+LTGovernor-DEM, Lieutenant Governor (D)
+LTGovernor-DEM-blankover-COUNT,3647,LTGovernor-DEM-blankover-PCT,3.6%
+LTGovernor-DEM-candidate-01,Della Au BELATTI,LTGovernor-DEM-candidate-01-VOTE,92817,LTGovernor-DEM-candidate-01-PCT,92.8%
+LTGovernor-DEM-candidate-02,John CHOI,LTGovernor-DEM-candidate-02-VOTE,48219,LTGovernor-DEM-candidate-02-PCT,48.2%
+LTGovernor-DEM-candidate-03,Ku L. (Bobby) CUADRA,LTGovernor-DEM-candidate-03-VOTE,26471,LTGovernor-DEM-candidate-03-PCT,26.4%
+LTGovernor-DEM-candidate-04,Derek S.K. KAWAKAMI,LTGovernor-DEM-candidate-04-VOTE,48182,LTGovernor-DEM-candidate-04-PCT,48.1%
+LTGovernor-DEM-candidate-05,Sam PULETASI,LTGovernor-DEM-candidate-05-VOTE,39210,LTGovernor-DEM-candidate-05-PCT,39.2%
+LTGovernor-NONP, Lieutenant Governor (N)
+LTGovernor-NONP-blankover-COUNT,1230,LTGovernor-NONP-blankover-PCT,1.2%
+LTGovernor-NONP-candidate-01,Kilakila KAMAU,LTGovernor-NONP-candidate-01-VOTE,9876,LTGovernor-NONP-candidate-01-PCT,9.87%
+
+StateSenate05-DEM, State Senator District 5 (D)
+StateSenate05-DEM-blankover-COUNT,1290,StateSenate05-DEM-blankover-PCT,1.2%
+StateSenate05-DEM-candidate-01,Troy N. HASHIMOTO,StateSenate05-DEM-candidate-01-VOTE,12872,StateSenate05-DEM-candidate-01-PCT,12.8%
+
+StateHouse09-DEM,State House District 9 (D)
+StateHouse09-DEM-blankover-COUNT,293,StateHouse09-DEM-blankover-PCT,29.3%
+StateHouse09-DEM-candidate-01,Justin H. WOODSON,StateHouse09-DEM-candidate-01-VOTE,2991,StateHouse09-DEM-candidate-01-PCT,2.9%
+StateHouse10-REPUB,State House District 10 (R)
+StateHouse10-REPUB-blankover-COUNT,512,StateHouse10-REPUB-blankover-PCT,11.9%
+StateHouse10-REPUB-candidate-01,Travis BUMANGLAG,StateHouse10-REPUB-candidate-01-VOTE,819,StateHouse10-REPUB-candidate-01-PCT,8.1%
+StateHouse10-DEM,State House District 10 (D)
+StateHouse10-DEM-blankover-COUNT,523,StateHouse10-DEM-blankover-PCT,12.1%
+StateHouse10-DEM-candidate-01,Ki'i KAHO'OHANOHANO,StateHouse10-DEM-candidate-01-VOTE,705,StateHouse10-DEM-candidate-01-PCT,16.3%
+StateHouse10-DEM-candidate-02,Tyson K. MIYAKE,StateHouse10-DEM-candidate-02-VOTE,3085,StateHouse10-DEM-candidate-02-PCT,71.5%
+StateHouse11-DEM,State House District 11 (D)
+StateHouse11-DEM-blankover-COUNT,728,StateHouse11-DEM-blankover-PCT,7.2%
+StateHouse11-DEM-candidate-01,Terez (T.Amato) AMATO,StateHouse11-DEM-candidate-01-VOTE,4521,StateHouse11-DEM-candidate-01-PCT,4.5%
+StateHouse11-REPUB,State House District 11 (R)
+StateHouse11-REPUB-blankover-COUNT,228,StateHouse11-REPUB-blankover-PCT,2.2%
+StateHouse11-REPUB-candidate-01,Sheila WALKER,StateHouse11-REPUB-candidate-01-VOTE,4821,StateHouse11-REPUB-candidate-01-PCT,4.8%
+StateHouse12-REPUB,State House District 12 (R)
+StateHouse12-REPUB-blankover-COUNT,2839,StateHouse12-REPUB-blankover-PCT,2.8%
+StateHouse12-REPUB-candidate-01,Dan JOHNSON,StateHouse12-REPUB-candidate-01-VOTE,28192,StateHouse12-REPUB-candidate-01-PCT,28.1%
+StateHouse12-DEM,State House District 12 (D)
+StateHouse12-DEM-blankover-COUNT,486,StateHouse12-DEM-blankover-PCT,14.7%
+StateHouse12-DEM-candidate-01,Keoni KUOHA,StateHouse12-DEM-candidate-01-VOTE,21541,StateHouse12-DEM-candidate-01-PCT,21.5%
+StateHouse12-DEM-candidate-02,Kyle T. YAMASHITA,StateHouse12-DEM-candidate-02-VOTE,21120,StateHouse12-DEM-candidate-02-PCT,21.1%
+StateHouse13-DEM,State House District 13 (D)
+StateHouse13-DEM-blankover-COUNT,486,StateHouse13-DEM-blankover-PCT,14.7%
+StateHouse13-DEM-candidate-01,Mahina POEPOE,StateHouse13-DEM-candidate-01-VOTE,2154,StateHouse13-DEM-candidate-01-PCT,65.0%
+StateHouse13-REPUB,State House District 13 (R)
+StateHouse13-REPUB-blankover-COUNT,282,StateHouse13-REPUB-blankover-PCT,38.5%
+StateHouse13-REPUB-candidate-01,Robin D. VANDERPOOL,StateHouse13-REPUB-candidate-01-VOTE,451,StateHouse13-REPUB-candidate-01-PCT,61.5%
+StateHouse14-DEM,State House District 14 (D)
+StateHouse14-DEM-blankover-COUNT,318,StateHouse14-DEM-blankover-PCT,15.1%
+StateHouse14-DEM-candidate-01,Kanamu BALINBIN,StateHouse14-DEM-candidate-01-VOTE,1201,StateHouse14-DEM-candidate-01-PCT,57.0%
+StateHouse14-DEM-candidate-02,Ashley OLSON,StateHouse14-DEM-candidate-02-VOTE,587,StateHouse14-DEM-candidate-02-PCT,27.9%
+StateHouse14-DEM-candidate-03,Sne PATEL,StateHouse14-DEM-candidate-03-VOTE,281,StateHouse14-DEM-candidate-03-PCT,19.1%
+StateHouse14-REPUB,State House District 14 (R)
+StateHouse14-REPUB-blankover-COUNT,221,StateHouse14-REPUB-blankover-PCT,29.2%
+StateHouse14-REPUB-candidate-01,Elle COCHRAN,StateHouse14-REPUB-candidate-01-VOTE,536,StateHouse14-REPUB-candidate-01-PCT,70.8%
+StateHouse14-GREEN,State House District 14 (G)
+StateHouse14-GREEN-blankover-COUNT,221,StateHouse14-GREEN-blankover-PCT,29.2%
+StateHouse14-GREEN-candidate-01,Pa'ele KIAKONA,StateHouse14-GREEN-candidate-01-VOTE,536,StateHouse14-GREEN-candidate-01-PCT,70.8%
+
+OHA-ATLARGE,OHA - At Large
+OHA-ATLARGE-blankover-COUNT,107761,OHA-ATLARGE-blankover-PCT,43.9%
+OHA-ATLARGE-candidate-01,Adrian (Kealii) AKINA,OHA-ATLARGE-candidate-01-VOTE,28753,OHA-ATLARGE-candidate-01-PCT,11.7%
+OHA-ATLARGE-candidate-02,Ikaika ANDERSON,OHA-ATLARGE-candidate-02-VOTE,16864,OHA-ATLARGE-candidate-02-PCT,6.9%
+OHA-ATLARGE-candidate-03,Karl Veto BAKER,OHA-ATLARGE-candidate-03-VOTE,36270,OHA-ATLARGE-candidate-03-PCT,14.8%
+OHA-ATLARGE-candidate-04,Shelby Pikachu BILLIONAIRE,OHA-ATLARGE-candidate-04-VOTE,25129,OHA-ATLARGE-candidate-04-PCT,10.2%
+OHA-ATLARGE-candidate-05,Jackie Kahookele BURKE,OHA-ATLARGE-candidate-05-VOTE,15726,OHA-ATLARGE-candidate-05-PCT,6.4%
+OHA-ATLARGE-candidate-06,Michelle (Mikala) COSTELLO,OHA-ATLARGE-candidate-06-VOTE,10329,OHA-ATLARGE-candidate-06-PCT,4.2%
+OHA-ATLARGE-candidate-07,Kanekoa (Koa) CRABBE,OHA-ATLARGE-candidate-07-VOTE,4858,OHA-ATLARGE-candidate-07-PCT,2.0%
+OHA-ATLARGE-candidate-08,Brickwood M. GALUTERIA,OHA-ATLARGE-candidate-08-VOTE,28223,OHA-ATLARGE-candidate-08-PCT,11.2%
+OHA-ATLARGE-candidate-09,Clifford K. KAUAULA,OHA-ATLARGE-candidate-09-VOTE,16212,OHA-ATLARGE-candidate-09-PCT,6.2%
+OHA-ATLARGE-candidate-10,Brendon Kalei'aina LEE,OHA-ATLARGE-candidate-10-VOTE,39270,OHA-ATLARGE-candidate-10-PCT,15.3%
+OHA-ATLARGE-candidate-11,Philip (Kawika) MARTIN,OHA-ATLARGE-candidate-11-VOTE,15129,OHA-ATLARGE-candidate-11-PCT,6.2%
+OHA-ATLARGE-candidate-12,R. Kunani NIHIPALI Sr.,OHA-ATLARGE-candidate-12-VOTE,15716,OHA-ATLARGE-candidate-12-PCT,6.3%
+OHA-ATLARGE-candidate-13,Kalena A. PARISH,OHA-ATLARGE-candidate-13-VOTE,10329,OHA-ATLARGE-candidate-13-PCT,4.2%
+OHA-ATLARGE-candidate-14,Keoni SOUZA,OHA-ATLARGE-candidate-14-VOTE,1203,OHA-ATLARGE-candidate-14-PCT,1.2%
+OHA-ATLARGE-candidate-15,John WAIHEE IV,OHA-ATLARGE-candidate-15-VOTE,1458,OHA-ATLARGE-candidate-15-PCT,1.4%
+
+Mayor-MAUI,Mayor
+Mayor-MAUI-blankover-COUNT,127761,Mayor-MAUI-blankover-PCT,12.7%
+Mayor-MAUI-candidate-01,Richard T. BISSEN Jr.,Mayor-MAUI-candidate-01-VOTE,98765,Mayor-MAUI-candidate-01-PCT,98.7%
+Mayor-MAUI-candidate-02,John DUNBAR,Mayor-MAUI-candidate-02-VOTE,87654,Mayor-MAUI-candidate-02-PCT,87.6%
+Mayor-MAUI-candidate-03,Justin HERRMANN,Mayor-MAUI-candidate-03-VOTE,78999,Mayor-MAUI-candidate-03-PCT,78.9%
+Mayor-MAUI-candidate-04,P. Denise LA COSTA,Mayor-MAUI-candidate-04-VOTE,65432,Mayor-MAUI-candidate-04-PCT,65.4%
+Mayor-MAUI-candidate-05,Travis A. LIGGETT,Mayor-MAUI-candidate-05-VOTE,26571,Mayor-MAUI-candidate-05-PCT,26.5%
+Mayor-MAUI-candidate-06,Joseph MOSES,Mayor-MAUI-candidate-06-VOTE,45362,Mayor-MAUI-candidate-06-PCT,45.3%
+Mayor-MAUI-candidate-07,Amy PETTERSON,Mayor-MAUI-candidate-07-VOTE,64721,Mayor-MAUI-candidate-07-PCT,64.7%
+Mayor-MAUI-candidate-08,Yuki Lei Kashiwa SUGIMURA,Mayor-MAUI-candidate-08-VOTE,99271,Mayor-MAUI-candidate-08-PCT,99.2%
+Mayor-MAUI-candidate-09,Callahan P. WELSH,Mayor-MAUI-candidate-09-VOTE,29481,Mayor-MAUI-candidate-09-PCT,29.3%
+Mayor-MAUI-candidate-10,Laurent ZAHND,Mayor-MAUI-candidate-10-VOTE,46271,Mayor-MAUI-candidate-10-PCT,46.2%
+
+Council-WAILUKUWAIHEEWAIKAPU,County Council - Wailuku Waihee Waikapu
+Council-WAILUKUWAIHEEWAIKAPU-blankover-COUNT,3570,Council-WAILUKUWAIHEEWAIKAPU-blankover-PCT,14.0%
+Council-WAILUKUWAIHEEWAIKAPU-candidate-01,James (Nahele) FORREST,Council-WAILUKUWAIHEEWAIKAPU-candidate-01-VOTE,10375,Council-WAILUKUWAIHEEWAIKAPU-candidate-01-PCT,40.8%
+Council-WAILUKUWAIHEEWAIKAPU-candidate-02,Randy Ha'aheo KONOHIA,Council-WAILUKUWAIHEEWAIKAPU-candidate-02-VOTE,10091,Council-WAILUKUWAIHEEWAIKAPU-candidate-02-PCT,39.7%
+Council-WAILUKUWAIHEEWAIKAPU-candidate-03,Ashley Awakea LINDSEY,Council-WAILUKUWAIHEEWAIKAPU-candidate-03-VOTE,1382,Council-WAILUKUWAIHEEWAIKAPU-candidate-03-PCT,5.4%
+Council-WAILUKUWAIHEEWAIKAPU-candidate-04,Alan Peter LLOYD,Council-WAILUKUWAIHEEWAIKAPU-candidate-04-VOTE,4728,Council-WAILUKUWAIHEEWAIKAPU-candidate-04-PCT,8.4%
+Council-WAILUKUWAIHEEWAIKAPU-candidate-05,Marvin MONIZ,Council-WAILUKUWAIHEEWAIKAPU-candidate-05-VOTE,8290,Council-WAILUKUWAIHEEWAIKAPU-candidate-05-PCT,12.6%
+Council-KAHULUI,County Council - Kahului
+Council-KAHULUI-blankover-COUNT,5671,Council-KAHULUI-blankover-PCT,5.6%
+Council-KAHULUI-candidate-01,Jason ABABAN,Council-KAHULUI-candidate-01-VOTE,28182,Council-KAHULUI-candidate-01-PCT,28.1%
+Council-KAHULUI-candidate-02,Kauanoe BATANGAN,Council-KAHULUI-candidate-02-VOTE,19291,Council-KAHULUI-candidate-02-PCT,19.2%
+Council-KAHULUI-candidate-03,Carol Lee KAMEKONA,Council-KAHULUI-candidate-03-VOTE,4051,Council-KAHULUI-candidate-03-PCT,4.0%
+Council-UPCOUNTRY,County Council - Upcountry
+Council-UPCOUNTRY-blankover-COUNT,4107,Council-UPCOUNTRY-blankover-PCT,16.2%
+Council-UPCOUNTRY-candidate-01,Derrick W. CABILES,Council-UPCOUNTRY-candidate-01-VOTE,4408,Council-UPCOUNTRY-candidate-01-PCT,17.3%
+Council-UPCOUNTRY-candidate-02,John B. Guard IV (Jb),Council-UPCOUNTRY-candidate-02-VOTE,14975,Council-UPCOUNTRY-candidate-02-PCT,58.9%
+Council-UPCOUNTRY-candidate-03,Bobby PAHIA,Council-UPCOUNTRY-candidate-03-VOTE,1928,Council-UPCOUNTRY-candidate-03-PCT,7.6%
+Council-UPCOUNTRY-candidate-04,Jon Masaru YOKOUCHI,Council-UPCOUNTRY-candidate-04-VOTE,7819,Council-UPCOUNTRY-candidate-04-PCT,20.8%

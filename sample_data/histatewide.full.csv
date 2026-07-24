@@ -1,0 +1,294 @@
+#Contest ID,Contest Title,Contest Seq Nbr,Contest Type,Contest Party,Mail Blank Votes,In-Person Blank Votes,Mail Over Votes,In-Person Over Votes,Mail Invalid Votes,In-Person Invalid Votes,Registered Voters,Total Precincts,Counted Precincts,Candidate ID,Candidate Name,Candidate Seq Nbr,Candidate Party,Mail Votes,In-Person Votes,Total Votes
+338,"U.S. Representative, Dist I",1,OF,N,8,0,0,0,0,0,0,223,0,1,"BERNING, Nathan M.",1,,0,0,42
+364,"U.S. Representative, Dist I",2,OF,G,3,0,0,0,0,0,0,223,0,1,"CONLEY, Jordan S.",1,,0,0,48
+104,"U.S. Representative, Dist I",3,OF,R,11,0,0,0,0,0,0,223,0,2,"LAM, Adriel C.",1,,0,0,53
+266,"U.S. Representative, Dist I",4,OF,D,2,0,1,0,0,0,0,223,0,1,"BOOKER, Jennifer",1,,0,0,14
+266,"U.S. Representative, Dist I",4,OF,D,2,0,1,0,0,0,0,223,0,2,"CASE, Ed",2,,0,0,35
+266,"U.S. Representative, Dist I",4,OF,D,2,0,1,0,0,0,0,223,0,4,"FATULA, Ben",3,,0,0,16
+266,"U.S. Representative, Dist I",4,OF,D,2,0,1,0,0,0,0,223,0,3,"KEOHOKALOLE, Jarrett K.",4,,0,0,47
+266,"U.S. Representative, Dist I",4,OF,D,2,0,1,0,0,0,0,223,0,5,"KISWANTO, Nicholas (Nick)",5,,0,0,10
+336,"U.S. Representative, Dist II",5,OF,N,2,0,0,0,0,0,0,273,0,2,"CODELIA, Edward A.",1,,0,0,32
+336,"U.S. Representative, Dist II",5,OF,N,2,0,0,0,0,0,0,273,0,1,"TERRY, Randall",2,,0,0,22
+269,"U.S. Representative, Dist II",6,OF,R,7,0,0,0,0,0,0,273,0,1,"AWA, Brenton",1,,0,0,35
+70,"U.S. Representative, Dist II",7,OF,D,6,0,1,0,0,0,0,273,0,3,"BASIN, Kirill",1,,0,0,11
+70,"U.S. Representative, Dist II",7,OF,D,6,0,1,0,0,0,0,273,0,5,"GUITHUES, Greg",2,,0,0,4
+70,"U.S. Representative, Dist II",7,OF,D,6,0,1,0,0,0,0,273,0,2,"KING, Steven",3,,0,0,15
+70,"U.S. Representative, Dist II",7,OF,D,6,0,1,0,0,0,0,273,0,4,"TOKUDA, Jill N.",4,,0,0,80
+543,Governor,8,OF,N,6,0,0,0,0,0,0,494,0,2,"GIUFFRE, John M. (Raghu)",1,,0,0,49
+543,Governor,8,OF,N,6,0,0,0,0,0,0,494,0,4,"HILL, Bu Laia",2,,0,0,33
+543,Governor,8,OF,N,6,0,0,0,0,0,0,494,0,3,"LEWMAN, Clyde McClain (Mac)",3,,0,0,11
+543,Governor,8,OF,N,6,0,0,0,0,0,0,494,0,1,"WILLIAMSON, Calvert A.",4,,0,0,7
+490,Governor,9,OF,R,13,0,1,0,0,0,0,494,0,2,"CORDERY, Gary",1,,0,0,57
+490,Governor,9,OF,R,13,0,1,0,0,0,0,494,0,3,"FUJIYAMA, Ken",2,,0,0,35
+377,Governor,10,OF,D,12,0,2,0,0,0,0,494,0,3,"BOURGOIN, Duke",1,,0,0,28
+377,Governor,10,OF,D,12,0,2,0,0,0,0,494,0,1,"GREEN, Josh",2,,0,0,143
+377,Governor,10,OF,D,12,0,2,0,0,0,0,494,0,4,"LUCAS-TADEO, George (Teva)",3,,0,0,32
+377,Governor,10,OF,D,12,0,2,0,0,0,0,494,0,2,"SHIM, Lauren Kapoliahi'iaka",4,,0,0,25
+591,Lieutenant Governor,11,OF,N,17,0,0,0,0,0,0,494,0,1,"KAMAU, Kilakila",1,,0,0,89
+581,Lieutenant Governor,12,OF,R,7,0,2,0,0,0,0,494,0,4,"ANTHONY, Daniel",1,,0,0,28
+581,Lieutenant Governor,12,OF,R,7,0,2,0,0,0,0,494,0,1,"CRESENCIA, Hopelin (Hope)",2,,0,0,14
+581,Lieutenant Governor,12,OF,R,7,0,2,0,0,0,0,494,0,3,"MEJIA, Margaret Rose",3,,0,0,28
+581,Lieutenant Governor,12,OF,R,7,0,2,0,0,0,0,494,0,2,"PETERS, Robert E.",4,,0,0,27
+415,Lieutenant Governor,13,OF,D,3,0,3,0,0,0,0,494,0,6,"BELATTI, Della Au",1,,0,0,74
+415,Lieutenant Governor,13,OF,D,3,0,3,0,0,0,0,494,0,4,"CHOI, John",2,,0,0,42
+415,Lieutenant Governor,13,OF,D,3,0,3,0,0,0,0,494,0,3,"CUADRA, Ku L. (Bobby)",3,,0,0,23
+415,Lieutenant Governor,13,OF,D,3,0,3,0,0,0,0,494,0,2,"KAWAKAMI, Derek S.K.",4,,0,0,78
+415,Lieutenant Governor,13,OF,D,3,0,3,0,0,0,0,494,0,5,"PULETASI, Sam",5,,0,0,19
+454,"State Senator, Dist 2",14,OF,L,0,0,0,0,0,0,0,18,0,1,"FOGEL, Frederick F.",1,,0,0,0
+567,"State Senator, Dist 2",15,OF,D,0,0,0,0,0,0,0,18,0,2,"AYNESSAZIAN, Tanya Yamanaka",1,,0,0,0
+567,"State Senator, Dist 2",15,OF,D,0,0,0,0,0,0,0,18,0,1,"SAN BUENAVENTURA, Joy",2,,0,0,15
+175,"State Senator, Dist 5",16,OF,D,0,0,0,0,0,0,0,22,0,1,"HASHIMOTO, Troy N.",1,,0,0,11
+447,"State Senator, Dist 8",17,OF,D,2,0,0,0,0,0,0,32,0,1,"KOUCHI, Ronald D.",1,,0,0,14
+505,"State Senator, Dist 9",18,OF,R,5,0,0,0,0,0,0,16,0,1,"CROSWELL, David A.",1,,0,0,19
+592,"State Senator, Dist 9",19,OF,D,8,0,0,0,0,0,0,16,0,1,"CHANG, Stanley",1,,0,0,34
+409,"State Senator, Dist 10",20,OF,D,0,0,0,0,0,0,0,22,0,1,"IHARA, Les, Jr.",1,,0,0,0
+409,"State Senator, Dist 10",20,OF,D,0,0,0,0,0,0,0,22,0,2,"SAYAMA, Jackson D.",2,,0,0,0
+547,"State Senator, Dist 11",21,OF,D,0,0,0,0,0,0,0,18,0,1,"FUKUNAGA, Carol",1,,0,0,0
+501,"State Senator, Dist 13",22,OF,R,0,0,0,0,0,0,0,12,0,1,"CHRISTIAN, Wallyn Kanoelani",1,,0,0,0
+469,"State Senator, Dist 13",23,OF,D,0,0,0,0,0,0,0,12,0,4,"AHU ISA, Lei",1,,0,0,0
+469,"State Senator, Dist 13",23,OF,D,0,0,0,0,0,0,0,12,0,5,"LOGUE, James",2,,0,0,0
+469,"State Senator, Dist 13",23,OF,D,0,0,0,0,0,0,0,12,0,2,"NAKAMATSU, Tricia Kwai Lin",3,,0,0,0
+469,"State Senator, Dist 13",23,OF,D,0,0,0,0,0,0,0,12,0,1,"NAKAMURA, Jordan K.",4,,0,0,0
+469,"State Senator, Dist 13",23,OF,D,0,0,0,0,0,0,0,12,0,3,"VASQUEZ, Lynn",5,,0,0,0
+495,"State Senator, Dist 14",24,OF,D,0,0,0,0,0,0,0,20,0,2,"KIM, Donna Mercado",1,,0,0,0
+495,"State Senator, Dist 14",24,OF,D,0,0,0,0,0,0,0,20,0,1,"MACPHERSON, Christy Kikue",2,,0,0,0
+477,"State Senator, Dist 15",25,OF,D,0,0,0,0,0,0,0,24,0,2,"WAKAI, Glenn",1,,0,0,0
+498,"State Senator, Dist 17",26,OF,D,0,0,0,0,0,0,0,14,0,2,"BROWN, Nani H.",1,,0,0,8
+498,"State Senator, Dist 17",26,OF,D,0,0,0,0,0,0,0,14,0,1,"DELA CRUZ, Donovan",2,,0,0,14
+436,"State Senator, Dist 19 Vacancy",27,OF,R,0,0,0,0,0,0,0,16,0,1,"PIERICK, Elijah",1,,0,0,0
+202,"State Senator, Dist 19 Vacancy",28,OF,D,0,0,0,0,0,0,0,16,0,2,"LAMOSAO, Rachele F.",1,,0,0,0
+202,"State Senator, Dist 19 Vacancy",28,OF,D,0,0,0,0,0,0,0,16,0,1,"RAHMAN, Inam Ikeda Perreira",2,,0,0,15
+442,"State Senator, Dist 20",29,OF,R,0,0,0,0,0,0,0,16,0,1,"CABANILLA ARAKAWA, Rida",1,,0,0,0
+442,"State Senator, Dist 20",29,OF,R,0,0,0,0,0,0,0,16,0,3,"FEVELLA, Kurt",2,,0,0,0
+442,"State Senator, Dist 20",29,OF,R,0,0,0,0,0,0,0,16,0,2,"MCDERMOTT, Bob",3,,0,0,0
+402,"State Senator, Dist 20",30,OF,D,0,0,0,0,0,0,0,16,0,1,"OWENS, Markus",1,,0,0,0
+406,"State Senator, Dist 21",31,OF,D,0,0,0,0,0,0,0,18,0,2,"GABBARD, Mike",1,,0,0,0
+387,"State Senator, Dist 25",32,OF,D,10,0,0,0,0,0,0,24,0,1,"LEE, Chris",1,,0,0,5
+387,"State Senator, Dist 25",32,OF,D,10,0,0,0,0,0,0,24,0,2,"SILVA, Bobby",2,,0,0,3
+231,"State Representative, Dist 1",33,OF,D,0,0,0,0,0,0,0,8,0,1,"KUSCH, Matthias",1,,0,0,0
+484,"State Representative, Dist 2",34,OF,R,4,0,0,0,0,0,0,8,0,1,"KENNEALY, Jonathan",1,,0,0,5
+153,"State Representative, Dist 2",35,OF,D,2,0,1,0,0,0,0,8,0,2,"HOLT, Cristina (Tina)",1,,0,0,9
+153,"State Representative, Dist 2",35,OF,D,2,0,1,0,0,0,0,8,0,1,"KEOHOKAPU LEE LOY, Sue",2,,0,0,2
+404,"State Representative, Dist 3",36,OF,L,0,0,0,0,0,0,0,10,0,1,"MARTIN, Austin",1,,0,0,0
+201,"State Representative, Dist 3",37,OF,D,0,0,0,0,0,0,0,10,0,2,"KEAWEKANE, Kuulei (Kiana)",1,,0,0,0
+201,"State Representative, Dist 3",37,OF,D,0,0,0,0,0,0,0,10,0,1,"TODD, Christopher L.T.",2,,0,0,18
+346,"State Representative, Dist 4",38,OF,R,0,0,0,0,0,0,0,8,0,1,"WITTENHAGEN, Zak",1,,0,0,0
+183,"State Representative, Dist 4",39,OF,D,0,0,0,0,0,0,0,8,0,2,"HUNT, Tamlyn (Tam)",1,,0,0,0
+183,"State Representative, Dist 4",39,OF,D,0,0,0,0,0,0,0,8,0,1,"ILAGAN, Greggor",2,,0,0,0
+467,"State Representative, Dist 5",40,OF,R,1,0,0,0,0,0,0,20,0,1,"MCCORMICK, Dalene",1,,0,0,1
+283,"State Representative, Dist 5",41,OF,D,1,0,0,0,0,0,0,20,0,1,"KANEALI'I-KLEINFELDER, Matt",1,,0,0,1
+283,"State Representative, Dist 5",41,OF,D,1,0,0,0,0,0,0,20,0,2,"KAPELA, Jeanne",2,,0,0,5
+331,"State Representative, Dist 6",42,OF,D,17,0,0,0,0,0,0,8,0,1,"KAHALOA, Kirstin",1,,0,0,9
+297,"State Representative, Dist 7",43,OF,D,0,0,0,0,0,0,0,14,0,1,"LOWEN, Nicole",1,,0,0,0
+566,"State Representative, Dist 8",44,OF,R,0,0,0,0,0,0,0,8,0,2,"CERMELJ, Hope Alohalani",1,,0,0,0
+566,"State Representative, Dist 8",44,OF,R,0,0,0,0,0,0,0,8,0,1,"PERREIRA, Monique",2,,0,0,0
+273,"State Representative, Dist 8",45,OF,D,0,0,0,0,0,0,0,8,0,1,"TARNAS, David A.",1,,0,0,0
+27,"State Representative, Dist 9",46,OF,D,0,0,0,0,0,0,0,10,0,1,"WOODSON, Justin H.",1,,0,0,11
+507,"State Representative, Dist 10",47,OF,R,0,0,0,0,0,0,0,14,0,2,"BUMANGLAG, Travis",1,,0,0,0
+156,"State Representative, Dist 10",48,OF,D,0,0,0,0,0,0,0,14,0,1,"KAHO'OHANOHANO, Ki'i",1,,0,0,0
+156,"State Representative, Dist 10",48,OF,D,0,0,0,0,0,0,0,14,0,2,"MIYAKE, Tyson K.",2,,0,0,0
+396,"State Representative, Dist 11",49,OF,R,0,0,0,0,0,0,0,8,0,2,"WALKER, Sheila",1,,0,0,0
+271,"State Representative, Dist 11",50,OF,D,0,0,0,0,0,0,0,8,0,1,"AMATO, Terez (T.Amato)",1,,0,0,0
+285,"State Representative, Dist 12",51,OF,R,0,0,0,0,0,0,0,10,0,1,"JOHNSON, Dan",1,,0,0,4
+188,"State Representative, Dist 12",52,OF,D,0,0,0,0,0,0,0,10,0,2,"KUOHA, Keoni",1,,0,0,6
+188,"State Representative, Dist 12",52,OF,D,0,0,0,0,0,0,0,10,0,1,"YAMASHITA, Kyle T.",2,,0,0,5
+330,"State Representative, Dist 13",53,OF,R,0,0,0,0,0,0,0,18,0,1,"VANDERPOOL, Robin D.",1,,0,0,4
+151,"State Representative, Dist 13",54,OF,D,5,0,0,0,0,0,0,18,0,1,"POEPOE, Mahina",1,,0,0,9
+493,"State Representative, Dist 14",55,OF,G,0,0,0,0,0,0,0,10,0,1,"KIAKONA, Pa'ele",1,,0,0,0
+290,"State Representative, Dist 14",56,OF,R,0,0,0,0,0,0,0,10,0,1,"COCHRAN, Elle",1,,0,0,0
+32,"State Representative, Dist 14",57,OF,D,0,0,0,0,0,0,0,10,0,2,"BALINBIN, Kanamu",1,,0,0,0
+32,"State Representative, Dist 14",57,OF,D,0,0,0,0,0,0,0,10,0,1,"OLSON, Ashley",2,,0,0,0
+32,"State Representative, Dist 14",57,OF,D,0,0,0,0,0,0,0,10,0,3,"PATEL, Sne",3,,0,0,0
+232,"State Representative, Dist 15",58,OF,D,1,0,0,0,0,0,0,10,0,1,"NAKAMURA, Nadine K.",1,,0,0,11
+323,"State Representative, Dist 16",59,OF,R,0,0,0,0,0,0,0,10,0,2,"HAZLEBECK, David",1,,0,0,3
+204,"State Representative, Dist 16",60,OF,D,0,0,0,0,0,0,0,10,0,1,"EVSLIN, Luke A.",1,,0,0,3
+300,"State Representative, Dist 17",61,OF,R,2,0,0,0,0,0,0,12,0,1,"CLUETT, Misty",1,,0,0,0
+165,"State Representative, Dist 17",62,OF,D,0,0,0,0,0,0,0,12,0,3,"MORIKAWA, Daynette (Dee)",1,,0,0,0
+165,"State Representative, Dist 17",62,OF,D,0,0,0,0,0,0,0,12,0,2,"SCHIMMELFENNIG, Chad K.",2,,0,0,1
+334,"State Representative, Dist 18",63,OF,R,5,0,0,0,0,0,0,10,0,1,"GEDEON, Joe",1,,0,0,4
+373,"State Representative, Dist 18",64,OF,D,13,0,0,0,0,0,0,10,0,1,"WATARU, James (Jamie)",1,,0,0,17
+36,"State Representative, Dist 19",65,OF,D,6,0,0,0,0,0,0,8,0,1,"HASHEM, Mark Jun",1,,0,0,10
+36,"State Representative, Dist 19",65,OF,D,6,0,0,0,0,0,0,8,0,2,"PACARRO, Kahi",2,,0,0,4
+276,"State Representative, Dist 20",66,OF,R,0,0,0,0,0,0,0,10,0,1,"ASING, David",1,,0,0,8
+37,"State Representative, Dist 20",67,OF,D,0,0,0,0,0,0,0,10,0,1,"NAKADA GRANDINETTI, Tina",1,,0,0,10
+167,"State Representative, Dist 21",68,OF,D,0,0,0,0,0,0,0,8,0,5,"ASUEGA-FUALAAU, Ranell",1,,0,0,0
+167,"State Representative, Dist 21",68,OF,D,0,0,0,0,0,0,0,8,0,4,"KNIGHT, Angie",2,,0,0,0
+167,"State Representative, Dist 21",68,OF,D,0,0,0,0,0,0,0,8,0,1,"MORROW, Jake Takaya",3,,0,0,0
+167,"State Representative, Dist 21",68,OF,D,0,0,0,0,0,0,0,8,0,2,"PHOMSOUVANH, Andrew",4,,0,0,0
+167,"State Representative, Dist 21",68,OF,D,0,0,0,0,0,0,0,8,0,3,"TURBIN, Derek",5,,0,0,0
+39,"State Representative, Dist 22",69,OF,D,0,0,0,0,0,0,0,10,0,1,"GARRETT, Andrew Takuya",1,,0,0,0
+548,"State Representative, Dist 23",70,OF,R,0,0,0,0,0,0,0,10,0,1,"MUH, Victor",1,,0,0,0
+203,"State Representative, Dist 23",71,OF,D,0,0,0,0,0,0,0,10,0,1,"OLDS, Ikaika M.",1,,0,0,0
+368,"State Representative, Dist 24",72,OF,N,0,0,0,0,0,0,0,8,0,1,"CLAUSEN, Jonathan",1,,0,0,0
+41,"State Representative, Dist 24",73,OF,D,0,0,0,0,0,0,0,8,0,2,"EASTMAN, Bulla",1,,0,0,0
+41,"State Representative, Dist 24",73,OF,D,0,0,0,0,0,0,0,8,0,1,"TAM, Adrian",2,,0,0,0
+42,"State Representative, Dist 25",74,OF,D,0,0,0,0,0,0,0,8,0,1,"IWAMOTO, Kim Coco",1,,0,0,0
+530,"State Representative, Dist 26",75,OF,R,0,0,0,0,0,0,0,8,0,2,"MCCREARY, Robin C. (Robyn)",1,,0,0,0
+530,"State Representative, Dist 26",75,OF,R,0,0,0,0,0,0,0,8,0,3,"SILVA, Tony",2,,0,0,0
+160,"State Representative, Dist 26",76,OF,D,0,0,0,0,0,0,0,8,0,2,"CHAR, Nathan Kenichi",1,,0,0,0
+160,"State Representative, Dist 26",76,OF,D,0,0,0,0,0,0,0,8,0,1,"FUJINAKA, Janel S.",2,,0,0,0
+160,"State Representative, Dist 26",76,OF,D,0,0,0,0,0,0,0,8,0,4,"HEIM, Arjuna",3,,0,0,0
+160,"State Representative, Dist 26",76,OF,D,0,0,0,0,0,0,0,8,0,3,"ROSS, Ian M.A.",4,,0,0,0
+44,"State Representative, Dist 27",77,OF,D,0,0,0,0,0,0,0,8,0,1,"TAKENOUCHI, Jenna W.Y.C.",1,,0,0,0
+45,"State Representative, Dist 28",78,OF,D,0,0,0,0,0,0,0,8,0,1,"ABIHAI, Reno",1,,0,0,0
+45,"State Representative, Dist 28",78,OF,D,0,0,0,0,0,0,0,8,0,5,"ALVES, Nadia",2,,0,0,0
+45,"State Representative, Dist 28",78,OF,D,0,0,0,0,0,0,0,8,0,4,"CARAVALHO, Ernest",3,,0,0,0
+45,"State Representative, Dist 28",78,OF,D,0,0,0,0,0,0,0,8,0,2,"NAGATANI, Anthony A. (Tony)",4,,0,0,0
+45,"State Representative, Dist 28",78,OF,D,0,0,0,0,0,0,0,8,0,3,"RATCLIFFE, Michael (Cov)",5,,0,0,0
+270,"State Representative, Dist 29",79,OF,R,0,0,0,0,0,0,0,8,0,1,"ABALOS, Tess",1,,0,0,0
+217,"State Representative, Dist 29",80,OF,D,0,0,0,0,0,0,0,8,0,1,"HUSSEY, Ikaika",1,,0,0,0
+217,"State Representative, Dist 29",80,OF,D,0,0,0,0,0,0,0,8,0,2,"MIZUNO, John M.",2,,0,0,0
+332,"State Representative, Dist 30",81,OF,R,0,0,0,0,0,0,0,8,0,2,"YBANEZ, Amanda",1,,0,0,0
+332,"State Representative, Dist 30",81,OF,R,0,0,0,0,0,0,0,8,0,3,"YOUNG, Angela Melody",2,,0,0,0
+190,"State Representative, Dist 30",82,OF,D,0,0,0,0,0,0,0,8,0,2,"FAATEA, Faatea S.",1,,0,0,0
+190,"State Representative, Dist 30",82,OF,D,0,0,0,0,0,0,0,8,0,3,"KEALOHA, Kekoa O Pololu",2,,0,0,0
+190,"State Representative, Dist 30",82,OF,D,0,0,0,0,0,0,0,8,0,1,"TEMPLO, Shirley Ann",3,,0,0,0
+291,"State Representative, Dist 31",83,OF,R,0,0,0,0,0,0,0,8,0,1,"VALDEZ, Nancy",1,,0,0,0
+179,"State Representative, Dist 31",84,OF,D,0,0,0,0,0,0,0,8,0,1,"ICHIYAMA, Linda",1,,0,0,0
+313,"State Representative, Dist 32",85,OF,R,0,0,0,0,0,0,0,10,0,1,"SHIMIZU, Garner M.",1,,0,0,0
+211,"State Representative, Dist 32",86,OF,D,0,0,0,0,0,0,0,10,0,2,"AIU, Micah Pookela Kim",1,,0,0,0
+173,"State Representative, Dist 33",87,OF,D,0,0,0,0,0,0,0,8,0,1,"KONG, Sam Satoru",1,,0,0,0
+324,"State Representative, Dist 34",88,OF,R,0,0,0,0,0,0,0,8,0,2,"DUPIO, Gaius, II (Kipi)",1,,0,0,0
+166,"State Representative, Dist 34",89,OF,D,0,0,0,0,0,0,0,8,0,1,"TAKAYAMA, Gregg",1,,0,0,0
+52,"State Representative, Dist 35",90,OF,D,0,0,0,0,0,0,0,12,0,1,"CHUN, Cory M.",1,,0,0,0
+53,"State Representative, Dist 36",91,OF,D,0,0,0,0,0,0,0,8,0,2,"BARSATAN, Eric C.",1,,0,0,0
+53,"State Representative, Dist 36",91,OF,D,0,0,0,0,0,0,0,8,0,3,"HARTSFIELD, Daisy Balais",2,,0,0,13
+53,"State Representative, Dist 36",91,OF,D,0,0,0,0,0,0,0,8,0,1,"MORITA, Maurice",3,,0,0,5
+511,"State Representative, Dist 37",92,OF,N,0,0,0,0,0,0,0,8,0,1,"SVRCINA, Emil",1,,0,0,4
+54,"State Representative, Dist 37",93,OF,D,7,0,1,0,0,0,0,8,0,1,"LA CHICA, Trish",1,,0,0,8
+54,"State Representative, Dist 37",93,OF,D,7,0,1,0,0,0,0,8,0,2,"NAGAMINE, Trevor T.",2,,0,0,19
+305,"State Representative, Dist 38",94,OF,R,1,0,0,0,0,0,0,8,0,1,"CHEAPE MATSUMOTO, Lauren",1,,0,0,11
+320,"State Representative, Dist 39",95,OF,R,0,0,0,0,0,0,0,12,0,1,"DEGRACIA, Daniel (Danny)",1,,0,0,0
+320,"State Representative, Dist 39",95,OF,R,0,0,0,0,0,0,0,12,0,2,"KAIWI, Wayne",2,,0,0,0
+56,"State Representative, Dist 39",96,OF,D,0,0,0,0,0,0,0,12,0,2,"DOCTOLERO, Loren Keola",1,,0,0,0
+56,"State Representative, Dist 39",96,OF,D,0,0,0,0,0,0,0,12,0,1,"ROSENLEE, Corey",2,,0,0,0
+312,"State Representative, Dist 40",97,OF,R,0,0,0,0,0,0,0,8,0,1,"REYES ODA, Julie",1,,0,0,0
+57,"State Representative, Dist 40",98,OF,D,0,0,0,0,0,0,0,8,0,1,"MARTINEZ, Rose",1,,0,0,0
+296,"State Representative, Dist 41",99,OF,R,0,0,0,0,0,0,0,10,0,1,"ALCOS, David A., III",1,,0,0,0
+301,"State Representative, Dist 42",100,OF,R,0,0,0,0,0,0,0,8,0,1,"GARCIA, Diamond",1,,0,0,0
+59,"State Representative, Dist 42",101,OF,D,0,0,0,0,0,0,0,8,0,1,"PARIS, Anthony Makana",1,,0,0,0
+289,"State Representative, Dist 43",102,OF,R,0,0,0,0,0,0,0,8,0,2,"MEDEIROS, Sheila",1,,0,0,0
+289,"State Representative, Dist 43",102,OF,R,0,0,0,0,0,0,0,8,0,3,"SOUZA, Kanani",2,,0,0,0
+419,"State Representative, Dist 44",103,OF,N,0,0,0,0,0,0,0,8,0,1,"DE LA CRUZ, Blessings",1,,0,0,0
+463,"State Representative, Dist 44",104,OF,R,0,0,0,0,0,0,0,8,0,2,"WEAVER, Charla (Kahealani)",1,,0,0,0
+61,"State Representative, Dist 44",105,OF,D,0,0,0,0,0,0,0,8,0,1,"KAHIKINA, Michael P.",1,,0,0,0
+61,"State Representative, Dist 44",105,OF,D,0,0,0,0,0,0,0,8,0,2,"KILA, Darius K.",2,,0,0,0
+303,"State Representative, Dist 45",106,OF,R,0,0,0,0,0,0,0,8,0,2,"MURAOKA, Chris",1,,0,0,0
+247,"State Representative, Dist 45",107,OF,D,0,0,0,0,0,0,0,8,0,1,"KAOPUA, Kalehua",1,,0,0,0
+314,"State Representative, Dist 46",108,OF,R,0,0,0,0,0,0,0,14,0,1,"GABRIEL, Daniel Michael",1,,0,0,0
+314,"State Representative, Dist 46",108,OF,R,0,0,0,0,0,0,0,14,0,2,"YOUNGSTROM, Rocklin",2,,0,0,0
+62,"State Representative, Dist 46",109,OF,D,0,0,0,0,0,0,0,14,0,1,"PERRUSO, Amy A.",1,,0,0,0
+288,"State Representative, Dist 47",110,OF,R,0,0,0,0,0,0,0,8,0,1,"TALAEAI, Mark",1,,0,0,0
+215,"State Representative, Dist 47",111,OF,D,0,0,0,0,0,0,0,8,0,1,"QUINLAN, Sean",1,,0,0,0
+172,"State Representative, Dist 48",112,OF,D,0,0,0,0,0,0,0,10,0,1,"KITAGAWA, Lisa C.",1,,0,0,0
+306,"State Representative, Dist 49",113,OF,R,0,0,0,0,0,0,0,12,0,1,"RODAS, 'Ale",1,,0,0,0
+65,"State Representative, Dist 49",114,OF,D,0,0,0,0,0,0,0,12,0,2,"MATAYOSHI, Scot",1,,0,0,0
+356,"State Representative, Dist 50",115,OF,G,0,0,0,0,0,0,0,10,0,1,"FITZGERALD, Jesse W.M.",1,,0,0,0
+66,"State Representative, Dist 50",116,OF,D,0,0,0,0,0,0,0,10,0,1,"LEE, Mike",1,,0,0,0
+154,"State Representative, Dist 51",117,OF,D,0,0,0,0,0,0,0,10,0,3,"HAUMSCHILD, Steve",1,,0,0,0
+154,"State Representative, Dist 51",117,OF,D,0,0,0,0,0,0,0,10,0,1,"KALAMA, Micah C.K.",2,,0,0,0
+154,"State Representative, Dist 51",117,OF,D,0,0,0,0,0,0,0,10,0,2,"MARTEN, Lisa",3,,0,0,0
+115,At-Large Trustee,118,OF,NON,690,0,10,0,0,0,0,494,0,7,"AKINA, Adrian (Kealii)",1,,0,0,115
+115,At-Large Trustee,118,OF,NON,690,0,10,0,0,0,0,494,0,6,"ANDERSON, Ikaika",2,,0,0,105
+115,At-Large Trustee,118,OF,NON,690,0,10,0,0,0,0,494,0,4,"BAKER, Karl Veto",3,,0,0,74
+115,At-Large Trustee,118,OF,NON,690,0,10,0,0,0,0,494,0,14,"BILLIONAIRE, Shelby Pikachu",4,,0,0,59
+115,At-Large Trustee,118,OF,NON,690,0,10,0,0,0,0,494,0,12,"BURKE, Jackie Kahookele",5,,0,0,69
+115,At-Large Trustee,118,OF,NON,690,0,10,0,0,0,0,494,0,16,"COSTELLO, Michelle (Mikala)",6,,0,0,60
+115,At-Large Trustee,118,OF,NON,690,0,10,0,0,0,0,494,0,2,"CRABBE, Kanekoa (Koa)",7,,0,0,58
+115,At-Large Trustee,118,OF,NON,690,0,10,0,0,0,0,494,0,9,"GALUTERIA, Brickwood M.",8,,0,0,91
+115,At-Large Trustee,118,OF,NON,690,0,10,0,0,0,0,494,0,5,"KAUAULA, Clifford K.",9,,0,0,56
+115,At-Large Trustee,118,OF,NON,690,0,10,0,0,0,0,494,0,13,"LEE, Brendon Kalei'aina",10,,0,0,45
+115,At-Large Trustee,118,OF,NON,690,0,10,0,0,0,0,494,0,11,"MARTIN, Philip (Kawika)",11,,0,0,48
+115,At-Large Trustee,118,OF,NON,690,0,10,0,0,0,0,494,0,1,"NIHIPALI, R. Kunani, Sr.",12,,0,0,61
+115,At-Large Trustee,118,OF,NON,690,0,10,0,0,0,0,494,0,10,"PARISH, Kalena A.",13,,0,0,57
+115,At-Large Trustee,118,OF,NON,690,0,10,0,0,0,0,494,0,8,"SOUZA, Keoni",14,,0,0,60
+115,At-Large Trustee,118,OF,NON,690,0,10,0,0,0,0,494,0,15,"WAIHEE, John, IV",15,,0,0,74
+152,"Councilmember, Dist 1",119,OF,NON,0,0,0,0,0,0,0,6,0,1,"DEL ROSARIO, Ren",1,,0,0,0
+152,"Councilmember, Dist 1",119,OF,NON,0,0,0,0,0,0,0,6,0,2,"KIMBALL, Heather L.",2,,0,0,0
+152,"Councilmember, Dist 1",119,OF,NON,0,0,0,0,0,0,0,6,0,3,"PENN, BJ",3,,0,0,0
+117,"Councilmember, Dist 2",120,OF,NON,3,0,0,0,0,0,0,12,0,2,"BAUTISTA, Blaine Kenji",1,,0,0,0
+117,"Councilmember, Dist 2",120,OF,NON,3,0,0,0,0,0,0,12,0,1,"BOTELHO, Wendy S.",2,,0,0,0
+117,"Councilmember, Dist 2",120,OF,NON,3,0,0,0,0,0,0,12,0,5,"FUKUSHIMA, JoNelle (Jo)",3,,0,0,3
+117,"Councilmember, Dist 2",120,OF,NON,3,0,0,0,0,0,0,12,0,4,"HALVERSEN, William John",4,,0,0,2
+117,"Councilmember, Dist 2",120,OF,NON,3,0,0,0,0,0,0,12,0,3,"KAGIWADA, Jennifer (Jenn)",5,,0,0,2
+176,"Councilmember, Dist 3",121,OF,NON,1,0,1,0,0,0,0,14,0,2,"CHANG, Kelton K.",1,,0,0,28
+176,"Councilmember, Dist 3",121,OF,NON,1,0,1,0,0,0,0,14,0,1,"ONISHI, Dennis (Fresh)",2,,0,0,10
+150,"Councilmember, Dist 4",122,OF,NON,0,0,0,0,0,0,0,4,0,1,"BURROWS, Shannon (Smiley)",1,,0,0,0
+150,"Councilmember, Dist 4",122,OF,NON,0,0,0,0,0,0,0,4,0,2,"ENRIQUEZ, Lloyd K.",2,,0,0,0
+150,"Councilmember, Dist 4",122,OF,NON,0,0,0,0,0,0,0,4,0,4,"HOFFELD, Cyd L. (Makanui)",3,,0,0,0
+150,"Councilmember, Dist 4",122,OF,NON,0,0,0,0,0,0,0,4,0,3,"OHARA, Eileen",4,,0,0,0
+209,"Councilmember, Dist 5",123,OF,NON,5,0,0,0,0,0,0,10,0,1,"KANEALII-KLEINFELDER, Dawn",1,,0,0,2
+209,"Councilmember, Dist 5",123,OF,NON,5,0,0,0,0,0,0,10,0,2,"MAKUAOLE-PERRIN, Chantel",2,,0,0,2
+209,"Councilmember, Dist 5",123,OF,NON,5,0,0,0,0,0,0,10,0,5,"MATSON, Shannon Lopeka",3,,0,0,2
+209,"Councilmember, Dist 5",123,OF,NON,5,0,0,0,0,0,0,10,0,3,"RODENHURST, Ikaika",4,,0,0,2
+209,"Councilmember, Dist 5",123,OF,NON,5,0,0,0,0,0,0,10,0,4,"TUPA'I, Jr",5,,0,0,2
+121,"Councilmember, Dist 6",124,OF,NON,4,0,1,0,0,0,0,10,0,1,"AKI, Zed Kaapana",1,,0,0,8
+121,"Councilmember, Dist 6",124,OF,NON,4,0,1,0,0,0,0,10,0,2,"CANELAS, Justin R.",2,,0,0,4
+121,"Councilmember, Dist 6",124,OF,NON,4,0,1,0,0,0,0,10,0,3,"ENRIQUES, Guy",3,,0,0,3
+121,"Councilmember, Dist 6",124,OF,NON,4,0,1,0,0,0,0,10,0,5,"JONES, Kyle Kepano",4,,0,0,1
+121,"Councilmember, Dist 6",124,OF,NON,4,0,1,0,0,0,0,10,0,4,"MASTERS, Jason R",5,,0,0,4
+220,"Councilmember, Dist 7",125,OF,NON,2,0,0,0,0,0,0,14,0,3,"HENRIQUES, Mark G.",1,,0,0,4
+220,"Councilmember, Dist 7",125,OF,NON,2,0,0,0,0,0,0,14,0,2,"OMBAC, Edgar B. (Eddie O)",2,,0,0,2
+220,"Councilmember, Dist 7",125,OF,NON,2,0,0,0,0,0,0,14,0,1,"POWERS, Manu",3,,0,0,17
+123,"Councilmember, Dist 8",126,OF,NON,15,0,0,0,0,0,0,6,0,2,"INABA, Holeka Goro",1,,0,0,0
+124,"Councilmember, Dist 9",127,OF,NON,0,0,0,0,0,0,0,8,0,1,"HUSTACE, James E.",1,,0,0,0
+568,Mayor,128,OF,NON,7,0,2,0,0,0,0,68,0,2,"BISSEN, Richard T., Jr.",1,,0,0,45
+568,Mayor,128,OF,NON,7,0,2,0,0,0,0,68,0,9,"DUNBAR, John",2,,0,0,3
+568,Mayor,128,OF,NON,7,0,2,0,0,0,0,68,0,1,"HERRMANN, Justin",3,,0,0,0
+568,Mayor,128,OF,NON,7,0,2,0,0,0,0,68,0,5,"LA COSTA, P. Denise",4,,0,0,4
+568,Mayor,128,OF,NON,7,0,2,0,0,0,0,68,0,3,"LIGGETT, Travis A.",5,,0,0,4
+568,Mayor,128,OF,NON,7,0,2,0,0,0,0,68,0,10,"MOSES, Joseph",6,,0,0,2
+568,Mayor,128,OF,NON,7,0,2,0,0,0,0,68,0,6,"PETTERSON, Amy",7,,0,0,1
+568,Mayor,128,OF,NON,7,0,2,0,0,0,0,68,0,7,"SUGIMURA, Yuki Lei Kashiwa",8,,0,0,14
+568,Mayor,128,OF,NON,7,0,2,0,0,0,0,68,0,4,"WELSH, Callahan P.",9,,0,0,5
+568,Mayor,128,OF,NON,7,0,2,0,0,0,0,68,0,8,"ZAHND, Laurent",10,,0,0,3
+488,Councilmember (Wailuku-Waihee-Waikapu),129,OF,NON,12,0,1,0,0,0,0,68,0,1,"FORREST, James (Nahele)",1,,0,0,29
+488,Councilmember (Wailuku-Waihee-Waikapu),129,OF,NON,12,0,1,0,0,0,0,68,0,4,"KONOHIA, Randy Ha'aheo",2,,0,0,11
+488,Councilmember (Wailuku-Waihee-Waikapu),129,OF,NON,12,0,1,0,0,0,0,68,0,3,"LINDSEY, Ashley Awakea",3,,0,0,17
+488,Councilmember (Wailuku-Waihee-Waikapu),129,OF,NON,12,0,1,0,0,0,0,68,0,2,"LLOYD, Alan Peter",4,,0,0,7
+488,Councilmember (Wailuku-Waihee-Waikapu),129,OF,NON,12,0,1,0,0,0,0,68,0,5,"MONIZ, Marvin",5,,0,0,13
+354,Councilmember (Kahului),130,OF,NON,12,0,1,0,0,0,0,68,0,1,"ABABAN, Jason",1,,0,0,28
+354,Councilmember (Kahului),130,OF,NON,12,0,1,0,0,0,0,68,0,3,"BATANGAN, Kauanoe",2,,0,0,22
+354,Councilmember (Kahului),130,OF,NON,12,0,1,0,0,0,0,68,0,2,"KAMEKONA, Carol Lee",3,,0,0,27
+132,Councilmember (Upcountry),131,OF,NON,11,0,2,0,0,0,0,68,0,5,"CABILES, Derrick W.",1,,0,0,30
+132,Councilmember (Upcountry),131,OF,NON,11,0,2,0,0,0,0,68,0,3,"GUARD, John B., IV (Jb)",2,,0,0,11
+132,Councilmember (Upcountry),131,OF,NON,11,0,2,0,0,0,0,68,0,2,"PAHIA, Bobby",3,,0,0,23
+132,Councilmember (Upcountry),131,OF,NON,11,0,2,0,0,0,0,68,0,4,"YOKOUCHI, Jon Masaru",4,,0,0,13
+374,Mayor,132,OF,NON,0,0,1,0,0,0,0,32,0,1,"ANDAYA-LINDSEY, Laura",1,,0,0,0
+374,Mayor,132,OF,NON,0,0,1,0,0,0,0,32,0,2,"CARVALHO, Bernard, Jr.",2,,0,0,6
+374,Mayor,132,OF,NON,0,0,1,0,0,0,0,32,0,6,"COWDEN, Felicia E.",3,,0,0,3
+374,Mayor,132,OF,NON,0,0,1,0,0,0,0,32,0,5,"DENIS, Megeso-William",4,,0,0,0
+374,Mayor,132,OF,NON,0,0,1,0,0,0,0,32,0,4,"RAPOZO, Mel",5,,0,0,25
+374,Mayor,132,OF,NON,0,0,1,0,0,0,0,32,0,3,"WIDENER, Michaela B.",6,,0,0,0
+136,Councilmember,133,OF,NON,57,0,2,0,0,0,0,32,0,1,"APPLEGATE, Paul Noboru",1,,0,0,1
+136,Councilmember,133,OF,NON,57,0,2,0,0,0,0,32,0,14,"BULOSAN, Addison",2,,0,0,18
+136,Councilmember,133,OF,NON,57,0,2,0,0,0,0,32,0,22,"COOTS, Mike",3,,0,0,1
+136,Councilmember,133,OF,NON,57,0,2,0,0,0,0,32,0,4,"CORREA, Michelle Kaleiohi",4,,0,0,5
+136,Councilmember,133,OF,NON,57,0,2,0,0,0,0,32,0,3,"DECOSTA, Billy D.",5,,0,0,6
+136,Councilmember,133,OF,NON,57,0,2,0,0,0,0,32,0,27,"FERNANDES CABERTO, Trysten",6,,0,0,3
+136,Councilmember,133,OF,NON,57,0,2,0,0,0,0,32,0,6,"HAUPT, Jeremy",7,,0,0,2
+136,Councilmember,133,OF,NON,57,0,2,0,0,0,0,32,0,7,"HOLLAND, Fern Anuenue",8,,0,0,24
+136,Councilmember,133,OF,NON,57,0,2,0,0,0,0,32,0,8,"KAIMINAAUAO, Keola",9,,0,0,3
+136,Councilmember,133,OF,NON,57,0,2,0,0,0,0,32,0,2,"KANESHIRO, Arryl J.",10,,0,0,16
+136,Councilmember,133,OF,NON,57,0,2,0,0,0,0,32,0,26,"LANGTAD, James R.",11,,0,0,4
+136,Councilmember,133,OF,NON,57,0,2,0,0,0,0,32,0,12,"LINDSEY, Thomas, Jr. (Tom)",12,,0,0,3
+136,Councilmember,133,OF,NON,57,0,2,0,0,0,0,32,0,9,"MARTIN, Umi",13,,0,0,8
+136,Councilmember,133,OF,NON,57,0,2,0,0,0,0,32,0,5,"MATTOS, John H. (Scooby)",14,,0,0,2
+136,Councilmember,133,OF,NON,57,0,2,0,0,0,0,32,0,17,"MONTEMAYOR, John",15,,0,0,8
+136,Councilmember,133,OF,NON,57,0,2,0,0,0,0,32,0,10,"MUKAI, Nelson",16,,0,0,9
+136,Councilmember,133,OF,NON,57,0,2,0,0,0,0,32,0,20,"OKHMAN, Yelena",17,,0,0,3
+136,Councilmember,133,OF,NON,57,0,2,0,0,0,0,32,0,18,"OZAKI, Todd R.",18,,0,0,16
+136,Councilmember,133,OF,NON,57,0,2,0,0,0,0,32,0,13,"POAI, Michael Roven",19,,0,0,4
+136,Councilmember,133,OF,NON,57,0,2,0,0,0,0,32,0,23,"RAPOZO, Cheree",20,,0,0,10
+136,Councilmember,133,OF,NON,57,0,2,0,0,0,0,32,0,15,"SECRETARIO, Rachel M.",21,,0,0,7
+136,Councilmember,133,OF,NON,57,0,2,0,0,0,0,32,0,16,"SHIGEMOTO, Taylor H.",22,,0,0,9
+136,Councilmember,133,OF,NON,57,0,2,0,0,0,0,32,0,11,"SMITH, Dane",23,,0,0,2
+136,Councilmember,133,OF,NON,57,0,2,0,0,0,0,32,0,25,"TRUJILLO, James (Jimmy T)",24,,0,0,2
+136,Councilmember,133,OF,NON,57,0,2,0,0,0,0,32,0,19,"WILSON, Herman K.",25,,0,0,6
+136,Councilmember,133,OF,NON,57,0,2,0,0,0,0,32,0,21,"WORKMAN, Skyler",26,,0,0,2
+137,"Councilmember, Dist II",134,OF,NON,17,0,0,0,0,0,0,32,0,1,"WEYER, Matt",1,,0,0,1
+140,"Councilmember, Dist IV",135,OF,NON,21,0,5,0,0,0,0,38,0,2,"GREGORY, Tara Malia",1,,0,0,36
+140,"Councilmember, Dist IV",135,OF,NON,21,0,5,0,0,0,0,38,0,1,"LIANG, Jason K.",2,,0,0,39
+140,"Councilmember, Dist IV",135,OF,NON,21,0,5,0,0,0,0,38,0,4,"OZAWA, Trevor",3,,0,0,32
+140,"Councilmember, Dist IV",135,OF,NON,21,0,5,0,0,0,0,38,0,3,"WATERS, Tommy",4,,0,0,38
+260,"Councilmember, Dist VIII",136,OF,NON,9,0,0,0,0,0,0,34,0,1,"OKIMOTO, Val Aquino",1,,0,0,81

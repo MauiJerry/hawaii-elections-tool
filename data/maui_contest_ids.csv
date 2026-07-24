@@ -1,0 +1,32 @@
+Contest ID,Contest Party,Contest Title,DataLink Key,DataLink Value
+338,N,"U.S. Representative, Dist I",USHouse01-NONP,US House District 1 (N)
+336,N,"U.S. Representative, Dist II",USHouse02-NONP,US House District 2 (N)
+266,D,"U.S. Representative, Dist I",USHouse01-DEM,US House District 1 (D)
+70,D,"U.S. Representative, Dist II",USHouse02-DEM,US House District 2 (D)
+364,G,"U.S. Representative, Dist I",USHouse01-GREEN,US House District 1 (G)
+104,R,"U.S. Representative, Dist I",USHouse01-REPUB,US House District 1 (R)
+269,R,"U.S. Representative, Dist II",USHouse02-REPUB,US House District 2 (R)
+377,D,Governor,Governor-DEM,Governor (D)
+490,R,Governor,Governor-REPUB,Governor (R)
+543,N,Governor,Governor-NONP,Governor (N)
+581,R,Lieutenant Governor,LTGovernor-REPUB,Lieutenant Governor (R)
+415,D,Lieutenant Governor,LTGovernor-DEM,Lieutenant Governor (D)
+591,N,Lieutenant Governor,LTGovernor-NONP,Lieutenant Governor (N)
+175,D,"State Senator, Dist 5",StateSenate05-DEM,State Senator District 5 (D)
+27,D,"State Representative, Dist 9",StateHouse09-DEM,State House District 9 (D)
+507,R,"State Representative, Dist 10",StateHouse10-REPUB,State House District 10 (R)
+156,D,"State Representative, Dist 10",StateHouse10-DEM,State House District 10 (D)
+271,D,"State Representative, Dist 11",StateHouse11-DEM,State House District 11 (D)
+396,R,"State Representative, Dist 11",StateHouse11-REPUB,State House District 11 (R)
+285,R,"State Representative, Dist 12",StateHouse12-REPUB,State House District 12 (R)
+188,D,"State Representative, Dist 12",StateHouse12-DEM,State House District 12 (D)
+151,D,"State Representative, Dist 13",StateHouse13-DEM,State House District 13 (D)
+330,R,"State Representative, Dist 13",StateHouse13-REPUB,State House District 13 (R)
+32,D,"State Representative, Dist 14",StateHouse14-DEM,State House District 14 (D)
+290,R,"State Representative, Dist 14",StateHouse14-REPUB,State House District 14 (R)
+493,G,"State Representative, Dist 14",StateHouse14-GREEN,State House District 14 (G)
+115,NON,At-Large Trustee,OHA-ATLARGE,OHA - At Large
+568,NON,Mayor,Mayor-MAUI,Mayor
+488,NON,Councilmember (Wailuku-Waihee-Waikapu),Council-WAILUKUWAIHEEWAIKAPU,County Council - Wailuku Waihee Waikapu
+354,NON,Councilmember (Kahului),Council-KAHULUI,County Council - Kahului
+132,NON,Councilmember (Upcountry),Council-UPCOUNTRY,County Council - Upcountry

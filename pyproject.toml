@@ -1,0 +1,18 @@
+[tool.pytest.ini_options]
+# Fail-loud discipline: surface every non-pass result, reject typo'd markers.
+addopts = "-ra --strict-markers"
+testpaths = ["tests"]
+python_files = ["m*_*.py", "test_*.py"]
+markers = [
+    "m0: smoke / tripwire (assets present, imports work)",
+    "m1: ingest + schema validation against the real 2026 file",
+    "m2: content-based is-it-new detector",
+    "m3: retrieve (HTTP download + auth, transient handling)",
+    "m4: datalink writer",
+    "m5: pipeline end-to-end (one cycle)",
+    "m6: Maui contest selection + filtering",
+    "m7: printable ODT results report writer",
+    "m8: PDF fallback ingest + vote overlay onto the roster",
+    "m9: broadcast chart rendering (pie/bar/background composite)",
+    "m10: broadcast delivery (Tricaster copy + print), fail-loud",
+]
